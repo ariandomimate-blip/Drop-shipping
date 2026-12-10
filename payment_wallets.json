@@ -1,0 +1,30 @@
+{
+  "brand": "Drop-shipping Store",
+  "payment_methods": {
+    "SEPA": {
+      "enabled": true,
+      "account_holder": "Adriano Luca Gauß",
+      "iban": "BE60903031556270",
+      "swift_bic": "TRWIBEB1XXX",
+      "payment_reference": "Order number"
+    },
+    "BTC": {
+      "enabled": true,
+      "network": "Bitcoin mainnet",
+      "address": "bc1q4q7lujkr8mcv9e7suet524uxjfwlaxm7aelq5y",
+      "qr_code": {
+        "enabled": true,
+        "format": "bitcoin-uri",
+        "include_order_amount": true
+      }
+    }
+  },
+  "payment_wallets": {
+    "BTC": "bc1q4q7lujkr8mcv9e7suet524uxjfwlaxm7aelq5y"
+  },
+  "payment_confirmation": {
+    "automatic": false,
+    "require_verified_transaction": true,
+    "require_txid_for_btc": true
+  }
+}
